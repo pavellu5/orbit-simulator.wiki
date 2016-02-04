@@ -17,10 +17,15 @@ To add a new object just insert six orbital elements, orbit period and some adit
 
 **Example**
 Earth
+
 1.00000011  0.01671022  0.00005  -11.26064  102.94719  100.46435
+
 365.2
+
 1
+
 0 0 1
+
 \-
 
 

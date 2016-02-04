@@ -6,7 +6,7 @@ Orbit simulator is written in matlab.
 ![simulation gif](https://github.com/pavellu5/orbit-simulator/blob/master/simulation.gif)
 
 ## Adding new object
-To add a new object just insert six orbital elements, orbit period and some aditional settings (like color and style of orbit line) to file **objectsinfo.txt**.
+To add a new object just insert six orbital elements, orbit period and some aditional settings (like color and style of orbit line) to file _objectsinfo.txt_.
 
 **Format of data in file:**
 * name

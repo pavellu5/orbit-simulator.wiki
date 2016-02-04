@@ -11,12 +11,12 @@ To add a new object just insert six orbital elements, orbit period and some adit
 **Format of data in file:**  
 * name
 * orbital elements (all 6 on 1 line - separeted with space)
- * a(semi-major axis[AU])
- * e(excentricity[deg])
- * i(inclination[deg])
- * omega(Longitude of ascending node [deg])
- * linedOmg(Longitude of perihelion[deg])
- * l(Mean Longitude[deg])
+ * Semi-major axis [AU]
+ * Excentricity[deg]
+ * Inclination [deg]
+ * Longitude of ascending node [deg]
+ * Longitude of perihelion [deg]
+ * Mean Longitude [deg]
 * orbital period
 * show planet on startup (1-yes;0-no)
 * color of orbit line (in matlab RGB)

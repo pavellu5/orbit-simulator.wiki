@@ -9,19 +9,19 @@ Orbit simulator is written in matlab.
 To add a new object just insert six orbital elements, orbit period and some aditional settings (like color and style of orbit line) to file _objectsinfo.txt_.
 
 **Format of data in file:**  
-1. name
-1. orbital elements (all 6 on 1 line - separeted with space)
- 1. a(semi-major axis[AU])
- 1. e(excentricity[deg])
- 1. i(inclination[deg])
- 1. omega(Longitude of ascending node [deg])
- 1. linedOmg(Longitude of perihelion[deg])
- 1. l(Mean Longitude[deg])
-1. orbital period
-1. show planet on startup (1-yes;0-no)
-1. color of orbit line (in matlab RGB)
-1. style of orbit line (- or -- or : or -.)
-1. %%% (data of one objects endings)
+* name
+* orbital elements (all 6 on 1 line - separeted with space)
+ * a(semi-major axis[AU])
+ * e(excentricity[deg])
+ * i(inclination[deg])
+ * omega(Longitude of ascending node [deg])
+ * linedOmg(Longitude of perihelion[deg])
+ * l(Mean Longitude[deg])
+* orbital period
+* show planet on startup (1-yes;0-no)
+* color of orbit line (in matlab RGB)
+* style of orbit line (- or -- or : or -.)
+* %%% (data of one objects endings)
 
 **Example - Earth**  
 `Earth`  

@@ -17,7 +17,7 @@ To add a new object just insert six orbital elements, orbit period and some adit
  * Longitude of ascending node [deg]
  * Longitude of perihelion [deg]
  * Mean Longitude [deg]
-* orbital period
+* orbital period [days]
 * show planet on startup (1-yes;0-no)
 * color of orbit line (in matlab RGB)
 * style of orbit line (- or -- or : or -.)
